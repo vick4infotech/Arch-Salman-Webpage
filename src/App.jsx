@@ -1,6 +1,7 @@
 import React, { Suspense } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import Layout from './components/Layout'
 
 const Home = React.lazy(() => import('./pages/Home'))
@@ -42,6 +43,7 @@ export default function App() {
           </Routes>
         </AnimatePresence>
       </Suspense>
+      <SpeedInsights />
     </Layout>
   )
 }
