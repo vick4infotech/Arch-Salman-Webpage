@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+::selection { background: rgba(179,155,94,.25); }
+a { text-underline-offset: 4px; }
+body { font-family: ui-sans-serif, system-ui, Inter, Segoe UI, Roboto, Helvetica, Arial; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+:focus-visible{
+  outline: 3px solid rgba(179,155,94,.55);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
