@@ -13,7 +13,6 @@ export default function ResponsiveImage({ src, alt, caption, className = '', rou
           className="absolute inset-0 h-full w-full object-cover"
         />
       </div>
-      {caption && <figcaption className="mt-2 text-xs text-slate-600">{caption}</figcaption>}
-    </figure>
+</figure>
   )
 }

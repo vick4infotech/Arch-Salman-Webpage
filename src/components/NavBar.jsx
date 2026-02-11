@@ -46,8 +46,8 @@ export default function NavBar() {
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/80 backdrop-blur">
       <Container className="flex h-16 items-center justify-between">
         <Link to="/" className="flex items-center gap-3">
-          <div className="grid h-9 w-9 place-items-center rounded-2xl bg-ink-900 text-white shadow-soft">
-            <span className="text-xs font-semibold tracking-wide">SI</span>
+          <div className="h-9 w-9 overflow-hidden rounded-2xl ring-1 ring-slate-200 bg-white shadow-soft">
+            <img src="/brand/logo.png" alt="Salman Idris" className="h-full w-full object-cover" loading="eager" decoding="async" />
           </div>
           <div className="leading-tight">
             <div className="text-sm font-semibold text-ink-900">Salman Idris</div>

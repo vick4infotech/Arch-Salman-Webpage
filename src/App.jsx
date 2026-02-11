@@ -17,7 +17,7 @@ function Loading() {
     <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8 py-14">
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
         <div className="text-sm font-medium text-ink-900">Loading…</div>
-        <div className="mt-2 text-sm text-slate-600">Fetching page components.</div>
+        <div className="mt-2 text-sm text-slate-600"></div>
       </div>
     </div>
   )

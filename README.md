@@ -48,7 +48,3 @@ Tip: if you have local high-res images later, place them in `public/images/` and
 This is a standard Vite static build:
 - Build command: `npm run build`
 - Output directory: `dist`
-
-## Notes on credibility
-
-Some lists (bills/motions) are structured for easy updates and include “Verify/Update” cues until you insert confirmed records.

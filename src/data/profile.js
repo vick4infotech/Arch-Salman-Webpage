@@ -7,7 +7,7 @@ export const profile = {
     {
       heading: "Overview",
       body:
-        "This profile page is structured for clarity and trust: a readable biography, a captioned photo gallery, verified recognitions, and downloadable documents. Replace or expand the text below with your official biography as needed.",
+        "",
     },
     {
       heading: "Approach to Public Service",
@@ -21,7 +21,7 @@ export const profile = {
     },
   ],
   gallery: [
-    {"src": "https://d1jcea4y7xhp7l.cloudfront.net/wp-content/uploads/2024/02/Screenshot_20240211-152351.jpg", "caption": "Portrait (official use)", "alt": "Hon. Architect Salman Idris portrait"},
+    {"src": "/images/portrait.jpg", "caption": "Portrait (official use)", "alt": "Hon. Architect Salman Idris portrait"},
     {"src": "https://kogireports.com/wp-content/uploads/2024/07/salman-Idris-3-646x400.jpg", "caption": "Public engagement", "alt": "Hon. Architect Salman Idris at a public engagement"},
     {"src": "https://www.thecable.ng/wp-content/uploads/2022/06/IMG-20220602-WA0000.jpg", "caption": "Official appearance", "alt": "Hon. Architect Salman Idris official appearance"},
     {"src": "https://kogireports.com/wp-content/uploads/2024/02/salman-Idris-2.jpg", "caption": "Profile portrait", "alt": "Hon. Architect Salman Idris profile portrait"},
@@ -34,7 +34,7 @@ export const profile = {
     {
       title: "Achievements & Recognitions",
       note:
-        "Add verified awards and recognitions here (title, awarding body, year). This site is designed to be updated as confirmations are added.",
+        "",
       items: [
         { label: "To be updated", value: "Insert verified recognitions" },
       ],
@@ -42,9 +42,9 @@ export const profile = {
   ],
   downloads: [
     {
-      label: "Download CV (PDF)",
+      label: "Download CV",
       href: "/downloads/salman-idris-cv-placeholder.pdf",
-      note: "Placeholder PDF — replace with official CV when ready.",
+      note: "Download CV",
     },
     {
       label: "Project Documents",

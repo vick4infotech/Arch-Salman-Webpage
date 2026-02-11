@@ -37,7 +37,7 @@ export default function Profile() {
         </Container>
       </div>
 
-      <Section title="Biography" subtitle="Structured blocks for readability and easy updates.">
+      <Section title="Biography" subtitle="">
         <div className="grid gap-4 lg:grid-cols-3">
           {profile.bio.map((b) => (
             <div key={b.heading} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
@@ -48,11 +48,11 @@ export default function Profile() {
         </div>
       </Section>
 
-      <Section title="Image Gallery" subtitle="High-quality images with captions. Tap any image to view full size." className="bg-slate-50">
+      <Section title="Image Gallery" subtitle="" className="bg-slate-50">
         <GalleryGrid items={profile.gallery} columns={4} />
       </Section>
 
-      <Section title="Achievements & Recognitions" subtitle="Maintain credibility by listing only verified entries.">
+      <Section title="Achievements & Recognitions" subtitle="">
         <div className="grid gap-4 md:grid-cols-2">
           {profile.recognitions.map((r) => (
             <div key={r.title} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
@@ -71,7 +71,7 @@ export default function Profile() {
         </div>
       </Section>
 
-      <Section title="Downloads" subtitle="Provide official PDFs for public reference (CV, project briefs, documents)." className="bg-slate-50">
+      <Section title="Downloads" subtitle="" className="bg-slate-50">
         <div className="grid gap-4 md:grid-cols-2">
           {profile.downloads.map((d) => (
             <div key={d.label} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
@@ -93,7 +93,7 @@ export default function Profile() {
         </div>
       </Section>
 
-      <Section title="FAQ" subtitle="Accordion layout for quick scanning.">
+      <Section title="FAQ" subtitle="">
         <Accordion items={faqs} />
       </Section>
     </AnimatedPage>

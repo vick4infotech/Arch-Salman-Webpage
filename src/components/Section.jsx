@@ -6,7 +6,7 @@ export default function Section({ id, title, subtitle, children, className = '',
   return (
     <section id={id} className={cn(dense ? 'py-10' : 'py-14 sm:py-16', className)}>
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
-        {(title || subtitle) && (
+        {(title || (subtitle && subtitle.trim())) && (
           <motion.header
             initial={{ opacity: 0, y: 14 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -19,7 +19,7 @@ export default function Section({ id, title, subtitle, children, className = '',
                 {title}
               </h2>
             )}
-            {subtitle && (
+            {subtitle && subtitle.trim() && (
               <p className="mt-2 max-w-3xl text-base sm:text-lg text-slate-600">
                 {subtitle}
               </p>

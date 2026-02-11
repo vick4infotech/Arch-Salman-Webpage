@@ -9,7 +9,7 @@ const variants = {
   primary: 'bg-ink-900 text-white hover:bg-ink-800 shadow-soft',
   secondary: 'bg-white text-ink-900 border border-slate-200 hover:border-slate-300 hover:bg-slate-50',
   ghost: 'bg-transparent text-ink-900 hover:bg-slate-100',
-  accent: 'bg-moss-700 text-white hover:bg-moss-600 shadow-soft',
+  accent: 'bg-gradient-to-r from-moss-700 to-ink-800 text-white hover:opacity-95 shadow-soft',
 }
 
 export default function Button({ as = 'button', to, href, variant = 'primary', className = '', children, ...props }) {

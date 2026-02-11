@@ -13,7 +13,7 @@ export default function Legislative() {
     <AnimatedPage>
       <Section
         title="Legislative Achievements"
-        subtitle="A proof-of-work layout: structured records, status tags, and year grouping. Replace placeholders with confirmed entries and references."
+        subtitle=""
         className="bg-slate-50"
       >
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

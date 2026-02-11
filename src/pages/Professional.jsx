@@ -9,7 +9,7 @@ import { profile } from '../data/profile'
 export default function Professional() {
   return (
     <AnimatedPage>
-      <Section title="Professional Achievements" subtitle={professional.intro} className="bg-slate-50">
+      <Section title="Professional Achievements" subtitle="" className="bg-slate-50">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7">
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">
@@ -36,7 +36,7 @@ export default function Professional() {
       </Section>
 
       {professional.sections.map((s) => (
-        <Section key={s.heading} title={s.heading} subtitle="Update these entries with verified details and images.">
+        <Section key={s.heading} title={s.heading} subtitle="">
           <div className="grid gap-4 md:grid-cols-2">
             {s.items.map((it) => (
               <div key={it.title} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-soft">

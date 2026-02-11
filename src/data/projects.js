@@ -38,7 +38,7 @@ export const projects = [
     description:
       "Improving electricity supply through targeted transformer installation and community coordination to reduce downtime and extend coverage.",
     images: [
-      { src: "https://democracynewsline.com/electricity-in-kabba-bunu-ijumu-constituency-to-receive-a-boost-as-reps-salman-idris-begins-the-installation-of-6-new-transformers-in-the-constituency.jpg", caption: "Electricity project coverage (press photo)", alt: "Electricity project with transformer installation" },
+      { src: "/images/transformer.jpg", caption: "Electricity project coverage (press photo)", alt: "Electricity project with transformer installation" },
     ],
   },
   {
@@ -52,8 +52,8 @@ export const projects = [
     description:
       "Routine inspection and oversight documentation for road and drainage work — with photo evidence, milestones, and status reporting.",
     images: [
-      { src: "https://theexposurenews.com.ng/wp-content/uploads/2024/07/IMG-20240715-WA0030.jpg", caption: "Site inspection (road/infrastructure)", alt: "Road inspection in the constituency" },
-      { src: "https://kogireports.com/wp-content/uploads/2024/07/Salman-Idris-Road-Inspection.jpg", caption: "Oversight visit and assessment", alt: "Oversight assessment during road inspection" },
+      { src: "/images/road.jpg", caption: "Site inspection (road/infrastructure)", alt: "Road inspection in the constituency" },
+      { src: "/images/road.jpg", caption: "Oversight visit and assessment", alt: "Oversight assessment during road inspection" },
     ],
   },
   {
@@ -67,8 +67,8 @@ export const projects = [
     description:
       "Structured empowerment support and distribution events with clear beneficiary tracking, locations, and post-event reporting.",
     images: [
-      { src: "https://gazettengr.com/wp-content/uploads/2023/12/IMG_20231225-WA0012.jpg", caption: "Empowerment distribution (event)", alt: "Empowerment distribution event in Kogi" },
-      { src: "https://independent.ng/christmas-salman-donates-items-worth-n150m-to-constituents-in-kogi.jpg", caption: "Coverage image (press)", alt: "Press coverage for empowerment distribution in Kogi" },
+      { src: "/images/empowerment.jpg", caption: "Empowerment distribution (event)", alt: "Empowerment distribution event in Kogi" },
+      { src: "/images/empowerment.jpg", caption: "Coverage image (press)", alt: "Press coverage for empowerment distribution in Kogi" },
     ],
   },
   {

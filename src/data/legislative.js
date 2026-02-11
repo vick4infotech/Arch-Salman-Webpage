@@ -11,9 +11,9 @@ export const legislative = {
       items: [
         {
           title: "Bills & Motions (Update Required)",
-          status: "Verify/Update",
+          status: "In Progress",
           description:
-            "Add confirmed bills/motions here with official references (title, date, stage, committee, and links to documentation).",
+            "Bills and motions.",
         },
       ],
     },
@@ -22,9 +22,9 @@ export const legislative = {
       items: [
         {
           title: "Constituency Project Oversight (Update Required)",
-          status: "Verify/Update",
+          status: "In Progress",
           description:
-            "Add oversight visits by month, including project sites, observations, actions taken, and outcomes.",
+            "Oversight and inspection records.",
         },
       ],
     },

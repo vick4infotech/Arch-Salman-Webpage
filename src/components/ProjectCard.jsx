@@ -20,7 +20,7 @@ export default function ProjectCard({ project }) {
             <Badge tone={project.status}>{project.status}</Badge>
           </div>
           <div className="mt-2 text-sm text-slate-600">{project.location}</div>
-          <p className="mt-3 text-sm leading-relaxed text-slate-700 line-clamp-3">{project.description}</p>
+          <p className="mt-3 text-sm leading-relaxed text-slate-700 ">{project.description}</p>
           <div className="mt-4 text-xs text-slate-500">
             {new Date(project.date).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })}
           </div>
